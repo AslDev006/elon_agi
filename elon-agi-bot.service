@@ -1,0 +1,21 @@
+[Unit]
+Description=E'lon AGI Bot - Uzluksiz Ishlash
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/opt/elon-agi-bot
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/python3 production_bot.py
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+# Environment variables
+Environment=BOT_TOKEN=8421246017:AAEvMnuGpvCp8qXaRdmNfNl4Cc-wXO0lFNQ
+Environment=CHANNEL_ID=-1002607568935
+
+[Install]
+WantedBy=multi-user.target

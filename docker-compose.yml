@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  elon-agi-bot:
+    build: .
+    container_name: elon-agi-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./logs:/app/logs
+    environment:
+      - PYTHONUNBUFFERED=1
+    networks:
+      - elon-agi-network
+
+networks:
+  elon-agi-network:
+    driver: bridge
+
+volumes:
+  logs:

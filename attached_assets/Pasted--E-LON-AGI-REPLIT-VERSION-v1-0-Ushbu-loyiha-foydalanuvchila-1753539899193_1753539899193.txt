@@ -1,0 +1,61 @@
+# E'LON AGI REPLIT VERSION (v1.0)
+# ===============================
+# Ushbu loyiha foydalanuvchilarga Telegram bot orqali e'lon joylash, AGI tomonidan tahrirlash, tasdiqlash
+# va Telegram kanalga chiqarish imkonini beradi. Replitda joylash uchun barcha kerakli kod va fayllar shu yerda.
+
+# 1. settings.py - Maxfiy sozlamalar
+BOT_TOKEN = "sizning_bot_token"
+CHANNEL_ID = "@elonagi_channel"  # yoki -1001234567890
+SUPABASE_URL = "https://xxxxxxxx.supabase.co"
+SUPABASE_KEY = "eyJhbGciOi...uzun_token"
+
+# 2. main.py
+import telebot
+from settings import BOT_TOKEN, CHANNEL_ID
+from agi_core.tahrir import agi_format_text
+from agi_core.filters import is_allowed
+
+bot = telebot.TeleBot(BOT_TOKEN)
+
+@bot.message_handler(commands=['start'])
+def start(msg):
+    bot.reply_to(msg, "Assalomu alaykum! E'loningizni yozing:")
+
+@bot.message_handler(func=lambda m: True)
+def handle_elon(msg):
+    user_text = msg.text
+    if not is_allowed(user_text):
+        bot.reply_to(msg, "❌ E'lon tarkibida taqiqlangan so'zlar mavjud.")
+        return
+    formatted = agi_format_text(user_text)
+    bot.send_message(CHANNEL_ID, formatted)
+    bot.reply_to(msg, "✅ E'lon kanalga yuborildi.")
+
+bot.infinity_polling()
+
+# 3. agi_core/tahrir.py
+def agi_format_text(text):
+    emojis = ["📦", "📱", "🚗", "🏠"]
+    return f"{emojis[0]} E'lon:\n{text}\n#elonagi"
+
+# 4. agi_core/filters.py
+def is_allowed(text):
+    blocked = ["siyosat", "diniy", "spam", "porn"]
+    for word in blocked:
+        if word in text.lower():
+            return False
+    return True
+
+# 5. requirements.txt
+telebot==0.0.5
+requests
+
+# 6. README_REPLIT.txt
+"""
+✅ E'LON AGI Replit uchun yo'riqnoma:
+1. Replit.com da yangi Python loyihasi yarating
+2. Barcha yuqoridagi fayllarni .py fayllar sifatida joylashtiring
+3. "Packages" bo'limida: `telebot`, `requests` kutubxonalarini o'rnating
+4. settings.py faylida TOKEN, CHANNEL_ID, SUPABASE ma'lumotlarini to'ldiring
+5. Run tugmasini bosing — bot ishga tushadi!
+"""

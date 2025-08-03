@@ -1,0 +1,12 @@
+2025-08-01 15:57:58,390 - INFO - 🤖 E'lon AGI Production Bot initialized
+2025-08-01 15:57:58,390 - INFO - 🌐 Webhook URL: https://elonagi.koyeb.app/webhook
+2025-08-01 15:57:58,391 - INFO - 🔌 Port: 8080
+2025-08-01 15:57:58,392 - INFO - 🚀 Starting E'lon AGI Production Webhook Bot...
+2025-08-01 15:57:58,393 - INFO - 🌐 Webhook: https://elonagi.koyeb.app/webhook
+2025-08-01 15:57:58,393 - INFO - 🔌 Port: 8080
+2025-08-01 15:57:58,395 - INFO - 📋 Loaded 2 agreed users
+2025-08-01 15:58:00,892 - INFO - ✅ Webhook set: https://elonagi.koyeb.app/webhook
+2025-08-01 15:58:01,012 - INFO - 🔍 Webhook info: URL=https://elonagi.koyeb.app/webhook, Pending=3
+2025-08-01 15:58:01,014 - INFO - ✅ Production webhook bot started on port 8080
+2025-08-01 15:58:01,015 - INFO - 🚀 Bot ready for 24/7 cloud operation!
+2025-08-01 15:58:01,016 - INFO - 🌐 Zero-sleeping architecture active

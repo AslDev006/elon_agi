@@ -1,0 +1,128 @@
+✅ E’lon AGI loyihasining to‘liq funksiyalari
+📌 1. Foydalanuvchidan e’lon qabul qilish
+Bot foydalanuvchidan oddiy matn ko‘rinishida e’lon oladi.
+
+Matn 10–2000 belgi oralig‘ida bo‘lishi shart.
+
+Yuborilgan matn darhol AGI tomonidan tahlil qilinadi.
+
+🧠 2. AGI asosida avtomatik tahlil va formatlash
+Matn ichida mahsulot turi aniqlanadi: mashina, uy, telefon, xizmat, va boshqalar.
+
+Shu asosida mos emoji va sarlavha avtomatik qo‘shiladi.
+
+Misol: "mashina" → 🚗 MASHINA E'LONI
+
+Matn tozalab, vizual jihatdan chiroyli ko‘rinishga keltiriladi.
+
+🛡 3. AGI asosida xavfsizlik va kontent filtri
+Bot diniy, siyosiy, reklama, pornografik va spam so‘zlarni aniqlaydi.
+
+Agar bunday so‘z topilsa:
+
+❌ E’lon “rad etildi” deb javob qaytariladi
+
+✅ E’lon hech qayerga chiqmaydi (na kanalga, na boshqa joyga)
+
+🧠 4. AGI avtomatik savollar berish (yig‘ish)
+Agar foydalanuvchi shunchaki yozsa:
+
+Men mashina sotmoqchiman
+
+Bot AGI orqali quyidagicha savollar bilan ma’lumotni to‘ldiradi:
+
+Mashinaning markasi va modeli qanday?
+
+Yili?
+
+Narxi?
+
+Holati?
+
+Qaysi shahar/joyda?
+
+Shundan so‘ng to‘liq e’lonni o‘zi formatlab kanalga yuboradi.
+
+📥 5. E’lonlarni Supabase bazasida saqlash (ixtiyoriy)
+Har bir foydalanuvchining yuborgan e’loni Supabase ma’lumotlar bazasida saqlanadi:
+
+user_id, matn, sana, kategoriya va h.k.
+
+Keyinchalik foydalanuvchiga tarix, ko‘rganlar soni, filtrlash, va h.k. imkon beradi.
+
+📤 6. Kanalga avtomatik joylashtirish (AI moderatsiyasi bilan)
+Har bir e’lon:
+
+AGI tomonidan filtrdan o‘tadi
+
+AGI tomonidan vizual tahrirlanadi
+
+Shundan so‘ng to‘g‘ridan-to‘g‘ri kanalga kategoriya asosida chiqadi.
+
+📎 7. Telegram kanal uchun maxsus imkoniyatlar
+Kategoriya bo‘yicha #hashtag lar avtomatik qo‘shiladi:
+
+#Mashina, #Uy, #Ijaraga, #Texnika, #Ish, #Xizmat, ...
+
+Har bir e’lon dizaynli va o‘qilishi oson ko‘rinishda chiqadi
+
+🔍 8. Kanalda qidiruv: eng arzon, eng sifatli
+AI orqali kanalga inline search imkoniyatini qo‘shish:
+
+eng arzon telefon, yaxshi holatdagi mashina, 1000$ dan arzon uylar kabi so‘rovlar bo‘yicha qidiruv.
+
+Har bir e’lon price qiymatiga ega bo‘lsa — AI eng arzonini saralaydi.
+
+🌎 9. Eng arzon mahsulotlarni butun internetdan topish
+Arzon AI bilan birlashtirilgani bois:
+
+OLX.uz, UyBozor.uz, Facebook Marketplace, Instagram, Yandex.Market, AliExpress, Amazon, Google Shopping kabi manbalardan eng arzonini qidiradi (kelajak funksiyasi).
+
+Natijani foydalanuvchiga yuboradi va qiyoslaydi.
+
+🔐 10. Himoya va xavfsizlik
+❌ Virus, ❌ Havfli linklar, ❌ Shubhali matnlar aniqlanadi
+
+Bot ishga tushganda Captcha bilan foydalanuvchini tekshiradi
+
+Kanalga faqat AGI tasdiqlagan e’lonlar chiqadi
+
+Har bir yuborilayotgan post telebot orqali xavfsiz o‘tkaziladi
+
+📷 11. Rasm va fayl yuklash (cheklovli)
+Har bir foydalanuvchi maksimum 4 ta rasm yuborishi mumkin
+
+Bot rasmlarni filtrlab, resursni tejab, kanalga faqat keraklisini yuboradi
+
+💳 12. To‘lov tizimi (Click/Payme – Keyinchalik)
+Premium e’lonlar uchun to‘lov tizimi tayyorlanmoqda:
+
+To‘lovdan so‘ng e’lon kanalning yuqorisida yoki “Tavsiya etilgan” bo‘limida chiqadi
+
+🧑‍💼 13. AGI + Moderator tizimi
+Siz (admin) kanalda e’lonni ko‘rib tasdiqlash/inkor qilish imkoniga ega bo‘lasiz
+
+Barcha tasdiqlash funksiyasi AGI orqali avtomatlashtirilgan
+
+Siz har bir e’londan so‘ng ✅ Ha, ❌ Yo‘q tugmasi orqali boshqarishingiz mumkin
+
+🔮 14. Kelajak funksiyalari (AGI asosida)
+Funksiya	Tavsif
+🗣 AI bilan ovozli muloqot	Mikrofon orqali gaplashish
+📷 Kamera orqali mahsulot aniqlash	Suratga olib, AI tanib e’lon yaratadi
+📑 Shartnoma/kafolat AI tavsiyasi	Harid-sotuv kontrakti yaratish yordamchisi
+🎯 Mos e’lonni taklif qilish	“Qaysi e’lon menga mos?” savoliga javob
+🧾 Statistik tahlil	Qaysi mahsulotlar ko‘proq sotilmoqda?
+🌤 Ob-havo asosida tavsiya	“Bugun yomg‘ir, shiyponlar kerak bo‘ladi” kabi
+🔗 API/SDK	Boshqa xizmatlar bizga ulanadi
+🌐 Global marketplace	Xalqaro e’lonlar manbasiga integratsiya
+🤖 Shaxsiy AGI Avatar	Har bir foydalanuvchiga mos profil
+🔒 Blockchain asosida e’lon ishonchliligi	E’lonlar firibgarlikdan himoyalanadi
+
+🎯 Xulosa:
+“E’lon AGI” — bu nafaqat oddiy Telegram bot yoki kanal, balki:
+
+✅ AGI asosidagi aqlli e’lon tizimi
+✅ AI bilan avtomatlashtirilgan formatlash, filtr va dizayn
+✅ Yuz minglab foydalanuvchiga mo‘ljallangan kuchli infratuzilma
+✅ Uzoq kelajakda yangilanib boruvchi, mustahkam va himoyalangan platforma

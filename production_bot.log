@@ -1,0 +1,71 @@
+2025-08-01 12:30:55,301 - __main__ - INFO - Bot initialized: @elon_agi_bot
+2025-08-01 12:30:55,303 - __main__ - INFO - 🚀 E'lon AGI Production Bot starting...
+2025-08-01 12:30:55,303 - __main__ - INFO - 📺 Channel: @elon_agi (https://t.me/elon_agi)
+2025-08-01 12:30:55,304 - __main__ - INFO - 🔧 Environment: Production Ready
+2025-08-01 12:30:55,304 - __main__ - INFO - 🚀 Bot ishga tushmoqda... (urinish #1)
+2025-08-01 12:33:05,088 - __main__ - INFO - Bot initialized: @elon_agi_bot
+2025-08-01 12:33:05,088 - __main__ - INFO - 🚀 E'lon AGI Production Bot starting...
+2025-08-01 12:33:05,088 - __main__ - INFO - 📺 Channel: @elon_agi (https://t.me/elon_agi)
+2025-08-01 12:33:05,088 - __main__ - INFO - 🔧 Environment: Production Ready
+2025-08-01 12:33:05,088 - __main__ - INFO - 🚀 Bot ishga tushmoqda... (urinish #1)
+2025-08-01 12:34:26,340 - __main__ - ERROR - Channel publishing error: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: chat not found
+2025-08-01 12:35:16,374 - __main__ - INFO - Bot initialized: @elon_agi_bot
+2025-08-01 12:35:16,376 - __main__ - INFO - 🚀 E'lon AGI Production Bot starting...
+2025-08-01 12:35:16,376 - __main__ - INFO - 📺 Channel: @elon_agi (https://t.me/elon_agi)
+2025-08-01 12:35:16,376 - __main__ - INFO - 🔧 Environment: Production Ready
+2025-08-01 12:35:16,378 - __main__ - INFO - 🚀 Bot ishga tushmoqda... (urinish #1)
+2025-08-01 12:36:38,079 - __main__ - ERROR - Channel publishing error: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: chat not found
+2025-08-01 12:36:59,288 - __main__ - INFO - Bot initialized: @elon_agi_bot
+2025-08-01 12:36:59,288 - __main__ - INFO - 🚀 E'lon AGI Production Bot starting...
+2025-08-01 12:36:59,288 - __main__ - INFO - 📺 Channel: @elon_agi (-1002607568935)
+2025-08-01 12:36:59,289 - __main__ - INFO - 🔧 Environment: Production Ready
+2025-08-01 12:36:59,289 - __main__ - INFO - 🚀 Bot ishga tushmoqda... (urinish #1)
+2025-08-01 12:40:59,456 - __main__ - INFO - Bot initialized: @elon_agi_bot
+2025-08-01 12:40:59,457 - __main__ - INFO - 🚀 E'lon AGI Production Bot starting...
+2025-08-01 12:40:59,457 - __main__ - INFO - 📺 Channel: @elon_agi (-1002607568935)
+2025-08-01 12:40:59,457 - __main__ - INFO - 🔧 Environment: Production Ready
+2025-08-01 12:40:59,458 - __main__ - INFO - 🧪 Testing bot handlers...
+2025-08-01 12:40:59,458 - __main__ - INFO - 📋 Registered handlers: 4
+2025-08-01 12:40:59,458 - __main__ - INFO - 🔘 Callback handlers: 1
+2025-08-01 12:40:59,458 - __main__ - INFO - 🚀 Bot ishga tushmoqda... (urinish #1)
+2025-08-01 12:41:45,559 - __main__ - INFO - Bot initialized: @elon_agi_bot
+2025-08-01 12:41:45,560 - __main__ - INFO - 🚀 E'lon AGI Production Bot starting...
+2025-08-01 12:41:45,561 - __main__ - INFO - 📺 Channel: @elon_agi (-1002607568935)
+2025-08-01 12:41:45,561 - __main__ - INFO - 🔧 Environment: Production Ready
+2025-08-01 12:41:45,561 - __main__ - INFO - 🧪 Testing bot handlers...
+2025-08-01 12:41:45,561 - __main__ - INFO - 📋 Registered handlers: 4
+2025-08-01 12:41:45,562 - __main__ - INFO - 🔘 Callback handlers: 1
+2025-08-01 12:41:45,562 - __main__ - INFO - 🚀 Bot ishga tushmoqda... (urinish #1)
+2025-08-01 12:41:47,910 - __main__ - INFO - 🔄 Starting infinity polling...
+2025-08-01 12:42:11,723 - __main__ - INFO - 🚀 /start command from user 254321826 (@innostartup)
+2025-08-01 12:42:11,723 - __main__ - INFO - 👤 Agreed users count: 0
+2025-08-01 12:42:11,723 - __main__ - INFO - ✅ User in agreed list: False
+2025-08-01 12:42:11,723 - __main__ - INFO - 📝 Sending agreement to user 254321826
+2025-08-01 12:42:11,724 - __main__ - INFO - 📝 Sending agreement to chat 254321826
+2025-08-01 12:42:12,148 - __main__ - INFO - ✅ Agreement sent successfully to chat 254321826
+2025-08-01 12:42:14,440 - __main__ - INFO - 🔘 Callback from user 254321826 (@innostartup): agree
+2025-08-01 12:42:14,441 - __main__ - INFO - ✅ User 254321826 agreed to terms. Total agreed: 1
+2025-08-01 12:46:11,109 - __main__ - INFO - Bot initialized: @elon_agi_bot
+2025-08-01 12:46:11,109 - __main__ - INFO - 🚀 E'lon AGI Production Bot starting...
+2025-08-01 12:46:11,110 - __main__ - INFO - 📺 Channel: @elon_agi (-1002607568935)
+2025-08-01 12:46:11,110 - __main__ - INFO - 🔧 Environment: Production Ready
+2025-08-01 12:46:11,110 - __main__ - INFO - 🧪 Testing bot handlers...
+2025-08-01 12:46:11,110 - __main__ - INFO - 📋 Registered handlers: 4
+2025-08-01 12:46:11,110 - __main__ - INFO - 🔘 Callback handlers: 1
+2025-08-01 12:46:11,110 - __main__ - INFO - 🚀 Bot ishga tushmoqda... (urinish #1)
+2025-08-01 12:46:13,457 - __main__ - INFO - 🔄 Starting infinity polling...
+2025-08-01 12:46:37,849 - production_ready_bot - INFO - Bot initialized: @elon_agi_bot
+2025-08-01 12:47:27,094 - __main__ - INFO - 🚀 /start command from user 254321826 (@innostartup)
+2025-08-01 12:47:27,095 - __main__ - INFO - 👤 Agreed users count: 0
+2025-08-01 12:47:27,095 - __main__ - INFO - ✅ User in agreed list: False
+2025-08-01 12:47:27,095 - __main__ - INFO - 📝 Sending agreement to user 254321826
+2025-08-01 12:47:27,095 - __main__ - INFO - 📝 Sending agreement to chat 254321826
+2025-08-01 12:47:27,584 - __main__ - INFO - ✅ Agreement sent successfully to chat 254321826
+2025-08-01 12:47:30,269 - __main__ - INFO - 🔘 Callback from user 254321826 (@innostartup): agree
+2025-08-01 12:47:30,270 - __main__ - INFO - ✅ User 254321826 agreed to terms. Total agreed: 1
+2025-08-01 12:48:13,826 - __main__ - INFO - 🚀 /start command from user 254321826 (@innostartup)
+2025-08-01 12:48:13,826 - __main__ - INFO - 👤 Agreed users count: 1
+2025-08-01 12:48:13,827 - __main__ - INFO - ✅ User in agreed list: True
+2025-08-01 12:48:30,179 - __main__ - INFO - 🚀 /start command from user 254321826 (@innostartup)
+2025-08-01 12:48:30,179 - __main__ - INFO - 👤 Agreed users count: 1
+2025-08-01 12:48:30,179 - __main__ - INFO - ✅ User in agreed list: True

@@ -1,0 +1,85 @@
+2025-08-01 12:19:53,267 - database.supabase_client - INFO - Supabase client muvaffaqiyatli yaratildi
+2025-08-01 12:19:53,269 - __main__ - WARNING - ⚠️ AGI modullari yuklanmadi: cannot import name 'tahrir_qilish' from 'agi_core.tahrir' (/home/runner/workspace/agi_core/tahrir.py)
+2025-08-01 12:19:53,270 - __main__ - INFO - 🚀 E'lon AGI Webhook Bot ishga tushmoqda...
+2025-08-01 12:19:53,270 - __main__ - INFO - 📺 Kanal: https://t.me/elon_agi
+2025-08-01 12:19:53,270 - __main__ - INFO - 🧠 AGI Status: Fallback
+2025-08-01 12:19:53,270 - __main__ - INFO - 🌐 Webhook: https://your-app.herokuapp.com/8421246017:AAGPNBi_XmdRegwwBiKKv4Gy6Vv0UjTXvXY/
+2025-08-01 12:19:53,281 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.124.2:5000
+2025-08-01 12:19:53,281 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-01 12:19:54,618 - werkzeug - INFO - 172.31.124.2 - - [01/Aug/2025 12:19:54] "GET / HTTP/1.1" 200 -
+2025-08-01 12:19:54,746 - __main__ - INFO - ✅ Webhook set: https://your-app.herokuapp.com/8421246017:AAGPNBi_XmdRegwwBiKKv4Gy6Vv0UjTXvXY/
+2025-08-01 12:20:02,961 - werkzeug - INFO - 127.0.0.1 - - [01/Aug/2025 12:20:02] "GET /health HTTP/1.1" 200 -
+2025-08-01 12:20:03,234 - werkzeug - INFO - 127.0.0.1 - - [01/Aug/2025 12:20:03] "GET / HTTP/1.1" 200 -
+2025-08-01 12:21:04,033 - database.supabase_client - INFO - Supabase client muvaffaqiyatli yaratildi
+2025-08-01 12:21:04,033 - __main__ - WARNING - ⚠️ AGI modullari yuklanmadi: cannot import name 'tahrir_qilish' from 'agi_core.tahrir' (/home/runner/workspace/agi_core/tahrir.py)
+2025-08-01 12:21:04,035 - __main__ - INFO - 🚀 E'lon AGI Webhook Bot ishga tushmoqda...
+2025-08-01 12:21:04,035 - __main__ - INFO - 📺 Kanal: @elon_agi
+2025-08-01 12:21:04,035 - __main__ - INFO - 🧠 AGI Status: Fallback
+2025-08-01 12:21:04,035 - __main__ - INFO - 🌐 Webhook: https://workspace.madinakhonmusto.repl.co/8421246017:AAGPNBi_XmdRegwwBiKKv4Gy6Vv0UjTXvXY/
+2025-08-01 12:21:04,041 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.124.2:5000
+2025-08-01 12:21:04,041 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-01 12:21:04,519 - werkzeug - INFO - 127.0.0.1 - - [01/Aug/2025 12:21:04] "GET / HTTP/1.1" 200 -
+2025-08-01 12:21:04,555 - werkzeug - INFO - 172.31.124.2 - - [01/Aug/2025 12:21:04] "GET / HTTP/1.1" 200 -
+2025-08-01 12:21:05,510 - __main__ - ERROR - ❌ Webhook setup error: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: bad webhook: Failed to resolve host: Name or service not known
+2025-08-01 12:25:30,927 - __main__ - INFO - 🚀 E'lon AGI Standalone Webhook Bot starting...
+2025-08-01 12:25:30,927 - __main__ - INFO - 📺 Channel: @elon_agi
+2025-08-01 12:25:30,927 - __main__ - INFO - 🌐 Webhook URL: https://elon-agi-bot.herokuapp.com/8421246017:AAGPNBi_XmdRegwwBiKKv4Gy6Vv0UjTXvXY/
+2025-08-01 12:25:30,927 - __main__ - INFO - 🔧 Environment: Standalone Production
+2025-08-01 12:25:31,447 - werkzeug - INFO - 172.31.124.2 - - [01/Aug/2025 12:25:31] "GET / HTTP/1.1" 200 -
+2025-08-01 12:25:41,563 - __main__ - INFO - 🚀 E'lon AGI Standalone Webhook Bot starting...
+2025-08-01 12:25:41,563 - __main__ - INFO - 📺 Channel: @elon_agi
+2025-08-01 12:25:41,563 - __main__ - INFO - 🌐 Webhook URL: https://elon-agi-bot.herokuapp.com/8421246017:AAGPNBi_XmdRegwwBiKKv4Gy6Vv0UjTXvXY/
+2025-08-01 12:25:41,563 - __main__ - INFO - 🔧 Environment: Standalone Production
+2025-08-01 12:25:41,583 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.124.2:5000
+2025-08-01 12:25:41,583 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-01 12:25:42,061 - werkzeug - INFO - 172.31.124.2 - - [01/Aug/2025 12:25:42] "GET / HTTP/1.1" 200 -
+2025-08-01 12:25:44,045 - __main__ - INFO - ✅ Webhook configured: https://elon-agi-bot.herokuapp.com/8421246017:AAGPNBi_XmdRegwwBiKKv4Gy6Vv0UjTXvXY/
+2025-08-01 12:26:08,617 - werkzeug - INFO - 127.0.0.1 - - [01/Aug/2025 12:26:08] "GET /health HTTP/1.1" 200 -
+2025-08-01 12:26:09,989 - werkzeug - INFO - 127.0.0.1 - - [01/Aug/2025 12:26:09] "GET / HTTP/1.1" 200 -
+2025-08-01 12:26:55,741 - werkzeug - INFO - 127.0.0.1 - - [01/Aug/2025 12:26:55] "GET /health HTTP/1.1" 200 -
+2025-08-01 12:26:57,270 - werkzeug - INFO - 127.0.0.1 - - [01/Aug/2025 12:26:57] "GET / HTTP/1.1" 200 -
+2025-08-01 12:27:02,338 - __main__ - INFO - 🚀 E'lon AGI Standalone Webhook Bot starting...
+2025-08-01 12:27:02,338 - __main__ - INFO - 📺 Channel: @elon_agi
+2025-08-01 12:27:02,338 - __main__ - INFO - 🌐 Webhook URL: https://elon-agi-bot.herokuapp.com/8421246017:AAGPNBi_XmdRegwwBiKKv4Gy6Vv0UjTXvXY/
+2025-08-01 12:27:02,338 - __main__ - INFO - 🔧 Environment: Standalone Production
+2025-08-01 12:27:02,350 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.124.2:5000
+2025-08-01 12:27:02,350 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-01 12:27:02,840 - werkzeug - INFO - 127.0.0.1 - - [01/Aug/2025 12:27:02] "GET / HTTP/1.1" 200 -
+2025-08-01 12:27:02,870 - werkzeug - INFO - 172.31.124.2 - - [01/Aug/2025 12:27:02] "GET / HTTP/1.1" 200 -
+2025-08-01 12:27:04,799 - __main__ - INFO - ✅ Webhook configured: https://elon-agi-bot.herokuapp.com/8421246017:AAGPNBi_XmdRegwwBiKKv4Gy6Vv0UjTXvXY/
+2025-08-01 12:27:53,499 - werkzeug - INFO - 127.0.0.1 - - [01/Aug/2025 12:27:53] "GET /health HTTP/1.1" 200 -
+2025-08-01 12:27:54,006 - __main__ - INFO - 🚀 E'lon AGI Standalone Webhook Bot starting...
+2025-08-01 12:27:54,011 - __main__ - INFO - 📺 Channel: @elon_agi
+2025-08-01 12:27:54,012 - __main__ - INFO - 🌐 Webhook URL: https://elon-agi-bot.herokuapp.com/8421246017:AAGPNBi_XmdRegwwBiKKv4Gy6Vv0UjTXvXY/
+2025-08-01 12:27:54,012 - __main__ - INFO - 🔧 Environment: Standalone Production
+2025-08-01 12:27:54,030 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.124.2:5000
+2025-08-01 12:27:54,030 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-01 12:27:54,531 - werkzeug - INFO - 172.31.124.2 - - [01/Aug/2025 12:27:54] "GET / HTTP/1.1" 200 -
+2025-08-01 12:27:56,482 - __main__ - INFO - ✅ Webhook configured: https://elon-agi-bot.herokuapp.com/8421246017:AAGPNBi_XmdRegwwBiKKv4Gy6Vv0UjTXvXY/
+2025-08-01 12:28:59,222 - __main__ - INFO - 🚀 E'lon AGI Standalone Webhook Bot starting...
+2025-08-01 12:28:59,222 - __main__ - INFO - 📺 Channel: @elon_agi
+2025-08-01 12:28:59,222 - __main__ - INFO - 🌐 Webhook URL: https://workspace.madinakhonmusto.repl.co/8421246017:AAGPNBi_XmdRegwwBiKKv4Gy6Vv0UjTXvXY/
+2025-08-01 12:28:59,222 - __main__ - INFO - 🔧 Environment: Standalone Production
+2025-08-01 12:28:59,234 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.124.2:5000
+2025-08-01 12:28:59,234 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-01 12:28:59,718 - werkzeug - INFO - 172.31.124.2 - - [01/Aug/2025 12:28:59] "GET / HTTP/1.1" 200 -
+2025-08-01 12:29:01,707 - __main__ - ERROR - ❌ Webhook setup error: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: bad webhook: Failed to resolve host: Name or service not known
+2025-08-01 12:29:04,775 - werkzeug - INFO - 127.0.0.1 - - [01/Aug/2025 12:29:04] "GET /health HTTP/1.1" 200 -
